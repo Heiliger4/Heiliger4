@@ -11,6 +11,8 @@
 ! FORWARD DEPLOYED ENGINEER // AI ENGINEERING // DEVOPS
 ```
 
+<p align="center"><img src="assets/snake.svg" width="100%" alt="Snake game: a green snake eats every active day on my contribution graph"></p>
+
 <p align="center">
   <b><a href="https://kiduspaulos.vercel.app">[ PORTFOLIO ]</a></b> &nbsp;
   <b><a href="https://www.linkedin.com/in/kiduspaulos">[ LINKEDIN ]</a></b> &nbsp;
