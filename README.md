@@ -32,9 +32,9 @@
 @@ kidus@night-shift:~$ cat mission.txt @@
 - demos that die after the meeting
 - agents nobody can stop
-+ AI that does real work inside real companies
-+ agents with memory, limits and a kill switch
-+ tested, containerised, shipped
++ I build software that does real work
++ I give my agents memory, limits and a kill switch
++ I test it, containerise it and ship it
 ```
 
 ```yaml
@@ -80,4 +80,4 @@ data:      [PostgreSQL, MongoDB, MySQL, Redis]
 
 <h2 align="center">░▒▓ OPEN A CHANNEL ▓▒░</h2>
 
-<p align="center"><b>Got a messy problem that AI might fix?</b><br><a href="https://t.me/k_p_44">&gt;&gt; Send it to me on Telegram &lt;&lt;</a></p>
+<p align="center"><b>Got a messy problem? I will build the fix.</b><br><a href="https://t.me/k_p_44">&gt;&gt; Send it to me on Telegram &lt;&lt;</a></p>
