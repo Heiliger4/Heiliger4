@@ -1,5 +1,5 @@
 ```diff
-@@ NEURAL LINK ESTABLISHED :: USER HEILIGER4 @@
++ NEURAL LINK ESTABLISHED :: USER HEILIGER4
 
 + ██╗  ██╗       ██████╗
 + ██║ ██╔╝       ██╔══██╗
@@ -8,7 +8,7 @@
 + ██║  ██╗██╗    ██║
 + ╚═╝  ╚═╝╚═╝    ╚═╝
 
-! FORWARD DEPLOYED ENGINEER // AI ENGINEERING // DEVOPS
++ FORWARD DEPLOYED ENGINEER // AI ENGINEERING // DEVOPS
 ```
 
 <p align="center"><img src="assets/snake.svg" width="100%" alt="Snake game: a green snake eats every active day on my contribution graph"></p>
@@ -24,19 +24,17 @@
 <h2 align="center">░▒▓ WHOAMI ▓▒░</h2>
 
 ```diff
-@@ kp@night-shift:~$ cat mission.txt @@
-- demos that die after the meeting
-- agents nobody can stop
-+ I build software that does real work
++ kp@night-shift:~$ cat mission.txt
++ I build software that does real work, not demos
 + I give my agents memory, limits and a kill switch
 + I test it, containerise it and ship it
 ```
 
-```yaml
-now:       Software Engineer in Test @ EagleLion
-testing:   national-scale banking apps, CBE SuperApp included
-degree:    B.Sc. Computer Science, 2026, CGPA 3.85
-certified: KCNA (Kubernetes and Cloud Native Associate)
+```diff
++ now:       Software Engineer in Test @ EagleLion
++ testing:   national-scale banking apps, CBE SuperApp included
++ degree:    B.Sc. Computer Science, 2026, CGPA 3.85
++ certified: KCNA (Kubernetes and Cloud Native Associate)
 ```
 
 <h2 align="center">░▒▓ SYSTEMS I BUILT ▓▒░</h2>
@@ -57,20 +55,20 @@ certified: KCNA (Kubernetes and Cloud Native Associate)
 **[Steering Vision Models towards Subjective Concepts with Language](https://github.com/Heiliger4/Teaching-VMs-Subjective-Concepts-with-Language)**, co-author, ACM CHI 2026 workshop. We steered a frozen vision model with plain-language feedback, with no retraining.
 
 ```diff
-@@ Precision@5: how many of the top five results are right @@
-- before  ██████████████████████░░░░░░░░  0.745
++ Precision@5: how many of the top five results are right
++ before  ██████████████████████░░░░░░░░  0.745
 + after   █████████████████████████░░░░░  0.835
 ```
 
 <h2 align="center">░▒▓ LOADOUT ▓▒░</h2>
 
-```yaml
-ai:        [LLM APIs, agents, MCP, evals, Ollama, Gemini]
-ml:        [PyTorch, TensorFlow, Hugging Face, CLIP, YOLO]
-devops:    [Docker, Kubernetes, Jenkins, Linux, Git, Vercel]
-testing:   [Playwright, Appium, RestAssured, Cucumber]
-languages: [Python, TypeScript, Go, Java, SQL, C++]
-data:      [PostgreSQL, MongoDB, MySQL, Redis]
+```diff
++ ai:        [LLM APIs, agents, MCP, evals, Ollama, Gemini]
++ ml:        [PyTorch, TensorFlow, Hugging Face, CLIP, YOLO]
++ devops:    [Docker, Kubernetes, Jenkins, Linux, Git, Vercel]
++ testing:   [Playwright, Appium, RestAssured, Cucumber]
++ languages: [Python, TypeScript, Go, Java, SQL, C++]
++ data:      [PostgreSQL, MongoDB, MySQL, Redis]
 ```
 
 <h2 align="center">░▒▓ OPEN A CHANNEL ▓▒░</h2>
