@@ -12,11 +12,11 @@
 ```
 
 <p align="center">
-  <b><a href="https://kiduspaulos.vercel.app">[ PORTFOLIO ]</a></b> &nbsp;
-  <b><a href="https://www.linkedin.com/in/kiduspaulos">[ LINKEDIN ]</a></b> &nbsp;
-  <b><a href="https://t.me/k_p_44">[ TELEGRAM ]</a></b> &nbsp;
-  <b><a href="mailto:pauloskidus48@gmail.com">[ EMAIL ]</a></b> &nbsp;
-  <b><a href="https://x.com/imkidusp">[ X ]</a></b>
+  <a href="https://kiduspaulos.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="links/portfolio-light.svg"><img src="links/portfolio-dark.svg" width="109" align="absmiddle" alt="[ PORTFOLIO ]"></picture></a> &nbsp;
+  <a href="https://www.linkedin.com/in/kiduspaulos"><picture><source media="(prefers-color-scheme: light)" srcset="links/linkedin-light.svg"><img src="links/linkedin-dark.svg" width="101" align="absmiddle" alt="[ LINKEDIN ]"></picture></a> &nbsp;
+  <a href="https://t.me/k_p_44"><picture><source media="(prefers-color-scheme: light)" srcset="links/telegram-light.svg"><img src="links/telegram-dark.svg" width="101" align="absmiddle" alt="[ TELEGRAM ]"></picture></a> &nbsp;
+  <a href="mailto:pauloskidus48@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="links/email-light.svg"><img src="links/email-dark.svg" width="76" align="absmiddle" alt="[ EMAIL ]"></picture></a> &nbsp;
+  <a href="https://x.com/imkidusp"><picture><source media="(prefers-color-scheme: light)" srcset="links/x-light.svg"><img src="links/x-dark.svg" width="42" align="absmiddle" alt="[ X ]"></picture></a>
 </p>
 
 <h2 align="center">░▒▓ WHOAMI ▓▒░</h2>
@@ -39,18 +39,18 @@
 
 | ID | SYSTEM | WHAT IT DOES |
 | :-: | :-- | :-- |
-| `0x01` | **[KESTREL](https://github.com/Heiliger4/kestrel-operator)** | A team of agents that finds clients, writes to them and books calls. Risky moves wait for a human yes.<br>`Python` `SQLite` `LLM APIs` |
-| `0x02` | **[DELIVERY HARNESS](https://github.com/Heiliger4/trp2-delivery-harness)** | One AI model builds the app. A rival model writes hidden tests for it. Only then does it ship.<br>`Python` `MCP` `Docker` |
-| `0x03` | **[SHARKCRAWL](https://github.com/Heiliger4/sharkcrawl)** | Describe the data you want. A local LLM reads the sites and returns a clean table.<br>`Node.js` `Crawl4AI` `Ollama` `Docker` |
-| `0x04` | **[COPPERLINE ROUTER](https://github.com/Heiliger4/trp2-copperline-router)** | Sends each step of a coding agent to the right model, weighing price against the job.<br>`TypeScript` `Docker` |
-| `0x05` | **[FINDERS](https://globalfinders.vercel.app)** | 500+ scholarships with an AI advisor and an application tracker. Live. [Source](https://github.com/Heiliger4/mini-finders)<br>`Next.js` `NestJS` `PostgreSQL` |
-| `0x06` | **[AI FILM PIPELINE](https://10x-video.vercel.app)** | One command turns a storyboard into a narrated film in two languages. [Source](https://github.com/Heiliger4/10x-video)<br>`Python` `Gemini` `FLUX` `FFmpeg` |
-| `0x07` | **[KUBERNETES LAB](https://github.com/Heiliger4/local-k8s)** | A whole cluster on one laptop: control plane, two workers, three apps.<br>`Kubernetes` `Docker` |
-| `0x08` | **[JENKINS LAB](https://github.com/Heiliger4/learn-jenkins-lab)** | A pipeline that lints, tests, packs an app into Docker and pushes it to Docker Hub.<br>`Jenkins` `Docker` `Node.js` |
+| `0x01` | <a href="https://github.com/Heiliger4/kestrel-operator"><picture><source media="(prefers-color-scheme: light)" srcset="links/kestrel-light.svg"><img src="links/kestrel-dark.svg" width="59" align="absmiddle" alt="KESTREL"></picture></a> | A team of agents that finds clients, writes to them and books calls. Risky moves wait for a human yes.<br>`Python` `SQLite` `LLM APIs` |
+| `0x02` | <a href="https://github.com/Heiliger4/trp2-delivery-harness"><picture><source media="(prefers-color-scheme: light)" srcset="links/delivery-harness-light.svg"><img src="links/delivery-harness-dark.svg" width="134" align="absmiddle" alt="DELIVERY HARNESS"></picture></a> | One AI model builds the app. A rival model writes hidden tests for it. Only then does it ship.<br>`Python` `MCP` `Docker` |
+| `0x03` | <a href="https://github.com/Heiliger4/sharkcrawl"><picture><source media="(prefers-color-scheme: light)" srcset="links/sharkcrawl-light.svg"><img src="links/sharkcrawl-dark.svg" width="84" align="absmiddle" alt="SHARKCRAWL"></picture></a> | Describe the data you want. A local LLM reads the sites and returns a clean table.<br>`Node.js` `Crawl4AI` `Ollama` `Docker` |
+| `0x04` | <a href="https://github.com/Heiliger4/trp2-copperline-router"><picture><source media="(prefers-color-scheme: light)" srcset="links/copperline-router-light.svg"><img src="links/copperline-router-dark.svg" width="143" align="absmiddle" alt="COPPERLINE ROUTER"></picture></a> | Sends each step of a coding agent to the right model, weighing price against the job.<br>`TypeScript` `Docker` |
+| `0x05` | <a href="https://globalfinders.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="links/finders-light.svg"><img src="links/finders-dark.svg" width="59" align="absmiddle" alt="FINDERS"></picture></a> | 500+ scholarships with an AI advisor and an application tracker. Live. <a href="https://github.com/Heiliger4/mini-finders"><picture><source media="(prefers-color-scheme: light)" srcset="links/source-light.svg"><img src="links/source-dark.svg" width="43" align="absmiddle" alt="SOURCE"></picture></a><br>`Next.js` `NestJS` `PostgreSQL` |
+| `0x06` | <a href="https://10x-video.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="links/ai-film-pipeline-light.svg"><img src="links/ai-film-pipeline-dark.svg" width="134" align="absmiddle" alt="AI FILM PIPELINE"></picture></a> | One command turns a storyboard into a narrated film in two languages. <a href="https://github.com/Heiliger4/10x-video"><picture><source media="(prefers-color-scheme: light)" srcset="links/source-light.svg"><img src="links/source-dark.svg" width="43" align="absmiddle" alt="SOURCE"></picture></a><br>`Python` `Gemini` `FLUX` `FFmpeg` |
+| `0x07` | <a href="https://github.com/Heiliger4/local-k8s"><picture><source media="(prefers-color-scheme: light)" srcset="links/kubernetes-lab-light.svg"><img src="links/kubernetes-lab-dark.svg" width="118" align="absmiddle" alt="KUBERNETES LAB"></picture></a> | A whole cluster on one laptop: control plane, two workers, three apps.<br>`Kubernetes` `Docker` |
+| `0x08` | <a href="https://github.com/Heiliger4/learn-jenkins-lab"><picture><source media="(prefers-color-scheme: light)" srcset="links/jenkins-lab-light.svg"><img src="links/jenkins-lab-dark.svg" width="92" align="absmiddle" alt="JENKINS LAB"></picture></a> | A pipeline that lints, tests, packs an app into Docker and pushes it to Docker Hub.<br>`Jenkins` `Docker` `Node.js` |
 
 <h2 align="center">░▒▓ RESEARCH ▓▒░</h2>
 
-**[Steering Vision Models towards Subjective Concepts with Language](https://github.com/Heiliger4/Teaching-VMs-Subjective-Concepts-with-Language)**, co-author, ACM CHI 2026 workshop. We steered a frozen vision model with plain-language feedback, with no retraining.
+**Steering Vision Models towards Subjective Concepts with Language**, co-author, ACM CHI 2026 workshop. We steered a frozen vision model with plain-language feedback, with no retraining. <a href="https://github.com/Heiliger4/Teaching-VMs-Subjective-Concepts-with-Language"><picture><source media="(prefers-color-scheme: light)" srcset="links/view-the-code-light.svg"><img src="links/view-the-code-dark.svg" width="94" align="absmiddle" alt="VIEW THE CODE"></picture></a>
 
 ```diff
 + Precision@5: how many of the top five results are right
@@ -71,4 +71,4 @@
 
 <h2 align="center">░▒▓ OPEN A CHANNEL ▓▒░</h2>
 
-<p align="center"><b>Got a messy problem? I will build the fix.</b><br><a href="https://t.me/k_p_44">&gt;&gt; Send it to me on Telegram &lt;&lt;</a></p>
+<p align="center"><b>Got a messy problem? I will build the fix.</b><br><a href="https://t.me/k_p_44"><picture><source media="(prefers-color-scheme: light)" srcset="links/send-it-to-me-on-telegram-light.svg"><img src="links/send-it-to-me-on-telegram-dark.svg" width="260" align="absmiddle" alt="&gt;&gt; SEND IT TO ME ON TELEGRAM &lt;&lt;"></picture></a></p>
