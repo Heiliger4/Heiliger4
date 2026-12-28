@@ -5,6 +5,19 @@
 <hr/>
 <h4 align="center"> I'm Kidus Paulos, a passionate software developer with a strong background in Computer Science, currently focused on becoming a full-stack developer with an emphasis on AI and machine learning. I love to code, design, and explore new ideas, with a special leaning toward JavaScript. I work across the stack using technologies like Node.js, React, Next.js, and TypeScript, and have experience with Laravel and Flask. Enthusiastic and challenge-driven, I'm always eager to learn, grow, and collaborate on impactful tech solutions.</h4>
 <br>
+<h2 align="center"> 🤖 AI Projects </h2>
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Kestrel](https://github.com/Heiliger4/kestrel-operator)** | Multi-agent sales operator with memory, owner approvals and a kill switch | Python, SQLite, LLM APIs |
+| **[Delivery Harness](https://github.com/Heiliger4/trp2-delivery-harness)** | Takes a client request, builds the app with one AI model and checks it with tests written by another | Python, MCP, Docker |
+| **[Sharkcrawl](https://github.com/Heiliger4/sharkcrawl)** | A local LLM reads websites and fills one clean table, with its own API and SDKs | Node.js, Crawl4AI, Ollama, React |
+| **[Finders](https://globalfinders.vercel.app)** | Live scholarship platform with an AI advisor ([code](https://github.com/Heiliger4/mini-finders)) | Next.js, NestJS, PostgreSQL |
+| **[AI film pipeline](https://10x-video.vercel.app)** | Turns a storyboard into a narrated film in English and Amharic ([code](https://github.com/Heiliger4/10x-video)) | Python, Gemini, FLUX, FFmpeg |
+| **[Copperline Router](https://github.com/Heiliger4/trp2-copperline-router)** | Picks which AI model handles each step of a coding agent | TypeScript, Docker |
+
+<br>
+
 <!-- Description about me -->
 <h2 align="center"> 🌟 About me </h2>
 
@@ -15,11 +28,11 @@
   <tr style="border: none;">
     <td style="border: none; padding: 0 20px 0 0; vertical-align: top;">
       <ul style="list-style-type: none; padding-left: 0;">
-        <li>🔭 I’m currently studying CS at <b>Saint Mary's University</b></li>
+        <li>🎓 I graduated in Computer Science from <b>Saint Mary's University</b> in 2026</li>
         <li>🤝 I’m looking to collaborate on Open Source Projects</li>
         <li>👨🏻‍💻 Most of my projects are available on <a href="https://github.com/Heiliger4?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li>📫 Feel free to contact me on <a href="https://www.linkedin.com/in/kidus-p-26a0862a6/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li>📝 Checkout my <a href="YOUR_LINK_HERE" target="_blank" rel="noopener noreferrer">Page</a></li>
+        <li>📝 Checkout my <a href="https://kiduspaulos.vercel.app/" target="_blank" rel="noopener noreferrer">Page</a></li>
       </ul>
     </td>
     <td style="border: none; padding: 0; text-align: right;">
