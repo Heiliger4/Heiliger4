@@ -1,11 +1,11 @@
 <a href="https://kiduspaulos.vercel.app"><img src="assets/banner.svg" width="100%" alt="Selam, I am Kidus Paulos. Forward deployed engineer. AI engineering and DevOps, from Addis Ababa. An illustrated sunrise over the city, where every character is one of the projects below."></a>
 
 <p align="center">
-  <a href="https://kiduspaulos.vercel.app"><img src="assets/btn-portfolio.svg" height="42" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/kiduspaulos"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></a>
-  <a href="https://t.me/k_p_44"><img src="assets/btn-telegram.svg" height="42" alt="Telegram"></a>
-  <a href="mailto:pauloskidus48@gmail.com"><img src="assets/btn-email.svg" height="42" alt="Email me"></a>
-  <a href="https://x.com/imkidusp"><img src="assets/btn-x.svg" height="42" alt="X"></a>
+  <a href="https://kiduspaulos.vercel.app"><img src="assets/btn-portfolio.svg" height="35" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/kiduspaulos"><img src="assets/btn-linkedin.svg" height="35" alt="LinkedIn"></a>
+  <a href="https://t.me/k_p_44"><img src="assets/btn-telegram.svg" height="35" alt="Telegram"></a>
+  <a href="mailto:pauloskidus48@gmail.com"><img src="assets/btn-email.svg" height="35" alt="Email me"></a>
+  <a href="https://x.com/imkidusp"><img src="assets/btn-x.svg" height="35" alt="X"></a>
 </p>
 
 I go where the problem is, learn how people really work, and leave them with software that runs. Most of what I build is AI: agents, LLM features and data pipelines, with the DevOps to keep them alive.
